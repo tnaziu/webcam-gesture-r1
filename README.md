@@ -1,24 +1,18 @@
-# Gesture Booth
-
-Animal face filters you control with your hands, running entirely in the browser.
-
-| Gesture | What happens |
+# gesture_booth
+ 
+Hand-controlled camera filters and sounds that run entirely in the browser. Your hand is tracked with sparkles the whole time.
+ 
+| Fingers up | What happens |
 |---|---|
-| 1 finger up | Turtle filter |
-| 2 fingers up | Monkey filter |
-| 3 fingers up | Cat filter |
-| 4 fingers up | Bunny filter |
-| Draw circles with a fingertip | Drum hits + orange sparkles. Faster circles = faster, louder, higher drums |
-| Pinch thumb + index finger | Meow |
-
-Keys `0`–`4` (or the buttons at the bottom) also switch filters. "Save photo" downloads a PNG.
-
+| 1 | Cat filter |
+| 2 | Monkey filter |
+| 3 | Meow |
+| 4 | Sparkle sound |
+| 5 (open hand, thumb out) | Drums |
+ 
+- The cat or monkey filter stays on until you switch it. Make a fist or lower your hand to stop a sound.
+- Sounds repeat while you hold the gesture.
+- The thumb only counts for 5, so spread your thumb out for drums.
+- The bottom row is clickable: 0 clears the filter, 1 and 2 pick a filter, 3 to 5 preview the sounds. Keys `0`-`5` do the same.
+- `save.png` downloads the current frame.
 Face and hand tracking uses [MediaPipe Tasks Vision](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker). Video never leaves the device.
-
-
-## Troubleshooting
-
-- **Nothing happens after Start:** allow camera permission in the browser's address-bar prompt.
-- **Filter flickers or won't change:** use brighter light and keep your hand about an arm's length away with fingers clearly separated.
-- **No sound:** check the device isn't muted. Sound starts after you press Start camera.
-- **Slow on older phones:** close other tabs; the app falls back to CPU tracking if GPU isn't available.
